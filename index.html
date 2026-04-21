@@ -4,24 +4,51 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bovas Praveen A | Full Stack Developer</title>
+  <meta
+    name="description"
+    content="Bovas Praveen A — Full Stack Developer and final-year Computer Science student from Chennai. Proficient in React.js, Java, Spring Boot, and Oracle SQL. Explore projects, experience, and certifications."
+  />
+  <meta
+    name="keywords"
+    content="Bovas Praveen, Full Stack Developer, React, Java, Spring Boot, Oracle SQL, Portfolio, Chennai"
+  />
+  <meta name="author" content="Bovas Praveen A" />
+  <meta property="og:title" content="Bovas Praveen A | Full Stack Developer" />
+  <meta
+    property="og:description"
+    content="Corporate-style developer portfolio showcasing projects, internships, and skills."
+  />
+  <meta property="og:type" content="website" />
+
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
 </head>
 <body>
 
   <!-- NAV -->
   <nav class="navbar" id="navbar">
     <div class="nav-brand">BP<span>.</span></div>
+
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#education">Education</a></li>
+      <li><a href="#awards">Awards</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+
+    <button class="hamburger" id="hamburger" aria-label="Open navigation menu">
+      <i class="fas fa-bars"></i>
+    </button>
   </nav>
 
   <!-- HERO -->
@@ -30,20 +57,40 @@
       <div class="hero-text">
         <p class="hero-greeting">Hello, I'm</p>
         <h1 class="hero-name">Bovas Praveen A</h1>
-        <h2 class="hero-title"><span id="typed-text"></span><span class="cursor">|</span></h2>
+        <h2 class="hero-title">
+          <span id="typed-text"></span><span class="cursor">|</span>
+        </h2>
+
         <p class="hero-summary">
-          Full Stack Developer & final-year CS student (CGPA 8.3/10, Top 3 in department) with hands-on experience building React/JavaScript frontends and RESTful backends. Proficient in Java, Spring Boot, and Oracle SQL.
+          Full Stack Developer & final-year CS student (CGPA 8.3/10, Top 3 in
+          department) with hands-on experience building React/JavaScript frontends,
+          RESTful backends, and responsive web applications using Java, Spring Boot,
+          Oracle SQL, HTML, CSS, and JavaScript.
         </p>
+
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#contact" class="btn btn-outline">Contact Me</a>
-        </div>
+  <a href="#projects" class="btn btn-primary">View Projects</a>
+
+  <a href="BOVAS PRAVEEN DEVELOPER.docx (1).pdf" download class="btn btn-outline">
+    <i class="fas fa-download"></i> Download CV
+  </a>
+
+  <a href="#contact" class="btn btn-outline">Contact Me</a>
+</div>
+
         <div class="hero-socials">
-          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-          <a href="mailto:bovaspraveensjcetcse@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://github.com/BovasPraveen" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/bovas-praveen-6a3051331/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="mailto:bovaspraveensjcetcse@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
         </div>
       </div>
+
       <div class="hero-photo">
         <div class="photo-frame">
           <img src="Profile.jpeg" alt="Bovas Praveen A" />
@@ -51,14 +98,27 @@
         <div class="photo-badge"><i class="fas fa-code"></i> Full Stack Dev</div>
       </div>
     </div>
+
     <div class="hero-stats">
-      <div class="stat"><span class="stat-num">8.3</span><span class="stat-label">CGPA</span></div>
+      <div class="stat">
+        <span class="stat-num">8.3</span>
+        <span class="stat-label">CGPA</span>
+      </div>
       <div class="stat-divider"></div>
-      <div class="stat"><span class="stat-num">Top 3</span><span class="stat-label">In Department</span></div>
+      <div class="stat">
+        <span class="stat-num">Top 3</span>
+        <span class="stat-label">In Department</span>
+      </div>
       <div class="stat-divider"></div>
-      <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Projects</span></div>
+      <div class="stat">
+        <span class="stat-num">5+</span>
+        <span class="stat-label">Experience / Training</span>
+      </div>
       <div class="stat-divider"></div>
-      <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Certifications</span></div>
+      <div class="stat">
+        <span class="stat-num">7+</span>
+        <span class="stat-label">Certificates</span>
+      </div>
     </div>
   </section>
 
@@ -69,97 +129,233 @@
         <span class="section-tag">Expertise</span>
         <h2 class="section-title">Technical Skills</h2>
       </div>
+
       <div class="skills-grid">
         <div class="skill-card">
           <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
           <h3>Frontend</h3>
           <div class="skill-tags">
-            <span>React.js</span><span>JavaScript ES6+</span><span>HTML5</span><span>CSS3</span><span>Responsive Design</span>
+            <span>React.js</span>
+            <span>JavaScript ES6+</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Responsive Design</span>
           </div>
         </div>
+
         <div class="skill-card">
           <div class="skill-icon"><i class="fas fa-server"></i></div>
           <h3>Backend</h3>
           <div class="skill-tags">
-            <span>Java</span><span>Spring Boot</span><span>RESTful APIs</span>
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>REST APIs</span>
           </div>
         </div>
+
         <div class="skill-card">
           <div class="skill-icon"><i class="fas fa-database"></i></div>
           <h3>Database</h3>
           <div class="skill-tags">
-            <span>Oracle SQL</span><span>MySQL</span><span>Schema Design</span><span>Query Optimisation</span>
+            <span>Oracle SQL</span>
+            <span>MySQL</span>
+            <span>Schema Design</span>
+            <span>Query Optimisation</span>
           </div>
         </div>
+
         <div class="skill-card">
           <div class="skill-icon"><i class="fas fa-tools"></i></div>
-          <h3>DevOps & Tools</h3>
+          <h3>Tools</h3>
           <div class="skill-tags">
-            <span>Git</span><span>GitHub</span><span>VS Code</span><span>Eclipse</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+            <span>Eclipse</span>
           </div>
         </div>
+
         <div class="skill-card">
           <div class="skill-icon"><i class="fas fa-robot"></i></div>
           <h3>AI Tools</h3>
           <div class="skill-tags">
-            <span>ChatGPT</span><span>GitHub Copilot</span><span>AI Code Review</span>
+            <span>ChatGPT</span>
+            <span>GitHub Copilot</span>
+            <span>AI Code Review</span>
           </div>
         </div>
+
         <div class="skill-card">
           <div class="skill-icon"><i class="fas fa-paint-brush"></i></div>
           <h3>Design & Media</h3>
           <div class="skill-tags">
-            <span>Adobe Photoshop</span><span>Premiere Pro</span><span>Canva</span>
+            <span>Adobe Photoshop</span>
+            <span>Premiere Pro</span>
+            <span>Canva</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
   <section class="section section-alt" id="experience">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Career</span>
-        <h2 class="section-title">Professional Experience</h2>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="timeline-header">
-              <div>
-                <h3>Full Stack Web Development Intern</h3>
-                <p class="company"><i class="fas fa-building"></i> Scion R&D</p>
-              </div>
-              <span class="timeline-date">Jul 2025 – Aug 2025</span>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Career</span>
+      <h2 class="section-title">Professional Experience</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <h3>Full Stack Web Development Intern</h3>
+              <p class="company"><i class="fas fa-building"></i> Scion R&amp;D</p>
             </div>
-            <ul class="timeline-points">
-              <li>Built responsive web interfaces with HTML5 and CSS3, achieving consistent cross-browser compatibility across Chrome, Firefox, and Safari.</li>
-              <li>Architected mobile-first, responsive frontend layouts that reduced layout shifts and improved load efficiency across all devices.</li>
-              <li>Leveraged GitHub Copilot to accelerate UI development and code review cycles.</li>
-            </ul>
+            <span class="timeline-date">Jul 2025 – Aug 2025</span>
           </div>
+          <ul class="timeline-points">
+            <li>Built responsive web interfaces with HTML5 and CSS3, achieving strong cross-browser compatibility.</li>
+            <li>Architected mobile-first frontend layouts that improved usability and device consistency.</li>
+            <li>Used GitHub Copilot to speed up UI development and streamline code review cycles.</li>
+          </ul>
         </div>
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="timeline-header">
-              <div>
-                <h3>Java Developer Intern</h3>
-                <p class="company"><i class="fas fa-building"></i> Elevate Labs</p>
-              </div>
-              <span class="timeline-date">Aug 2025 – Sep 2025</span>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <h3>Java Developer Intern</h3>
+              <p class="company"><i class="fas fa-building"></i> Elevate Labs</p>
             </div>
-            <ul class="timeline-points">
-              <li>Refactored complex Java backend logic into modular, reusable components, reducing code redundancy and improving maintainability.</li>
-              <li>Performed comprehensive software testing and debugging in Eclipse IDE, resolving critical logic errors and improving application stability.</li>
-            </ul>
+            <span class="timeline-date">Aug 2025 – Sep 2025</span>
           </div>
+          <ul class="timeline-points">
+            <li>Awarded <strong>Best Performer</strong> for exceptional dedication and technical skill.</li>
+            <li>Contributed to real-world projects by developing robust backend solutions using Java.</li>
+            <li>Collaborated with cross-functional teams to solve complex problems and improve application performance.</li>
+            <li>Demonstrated analytical thinking and professionalism in a high-paced development environment.</li>
+          </ul>
+          <a
+            href="https://drive.google.com/file/d/1JWOD6UDpPp7SA17oqdhmjMN5Z34ZpmQM/preview"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cert-btn"
+          >
+            <i class="fas fa-certificate"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <h3>Web Development Intern</h3>
+              <p class="company"><i class="fas fa-building"></i> InternPe</p>
+            </div>
+            <span class="timeline-date">Jul 2025 – Aug 2025</span>
+          </div>
+          <ul class="timeline-points">
+            <li>Completed a focused internship in web development with hands-on exposure to modern frontend and backend technologies.</li>
+            <li>Developed and deployed web-based tasks with emphasis on clean code and user-centric design.</li>
+            <li>Praised for a sincere, dedicated attitude and strong job knowledge.</li>
+          </ul>
+          <a
+            href="https://drive.google.com/file/d/1YwaoSHiA4vwpswAoLMPDnsGL7gwSnO56/preview"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cert-btn"
+          >
+            <i class="fas fa-certificate"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <h3>Application Developer (Web &amp; Mobile)</h3>
+              <p class="company"><i class="fas fa-building"></i> Skill India (PMKVY)</p>
+            </div>
+            <span class="timeline-date">540 Hours • Certified Sep 2025</span>
+          </div>
+          <ul class="timeline-points">
+            <li>Completed an intensive 540-hour competency program under the IT-ITeS Sector Skills Council (NASSCOM).</li>
+            <li>Achieved <strong>Grade A</strong> in professional assessment for Web and Mobile Application Development.</li>
+            <li>Mastered 18 credits at NCrF/NSQF Level 5 focused on industry-standard software development lifecycles.</li>
+          </ul>
+          <a
+            href="https://drive.google.com/file/d/1ANphBF0DN76d1D3WhfjcvMM432sKkzCF/preview"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cert-btn"
+          >
+            <i class="fas fa-certificate"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <h3>Full Stack Developer Intern</h3>
+              <p class="company"><i class="fas fa-building"></i> Codtech IT Solutions Pvt. Ltd.</p>
+            </div>
+            <span class="timeline-date">2025</span>
+          </div>
+          <ul class="timeline-points">
+            <li>Worked on full stack development tasks involving frontend and backend integration.</li>
+            <li>Built practical project components using modern web development tools and workflows.</li>
+            <li>Strengthened debugging, deployment, and project implementation skills through hands-on work.</li>
+          </ul>
+          <a
+            href="https://drive.google.com/file/d/1Lj9FuEuU9BbWlc3B-uUuzT8NpPVMnE83/preview"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cert-btn"
+          >
+            <i class="fas fa-certificate"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <h3>Software Development Trainee</h3>
+              <p class="company"><i class="fas fa-building"></i> Techvolt Software Pvt. Ltd.</p>
+            </div>
+            <span class="timeline-date">Apr 2024</span>
+          </div>
+          <ul class="timeline-points">
+            <li>Participated in a specialized technical training program focused on software development.</li>
+            <li>Gained foundational exposure to corporate software engineering practices and industrial workflows in Coimbatore.</li>
+          </ul>
+          <a
+            href="https://drive.google.com/file/d/13Zj5jG4k9fP6e8NHxsRjQOTn3rZMdeDu/preview"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cert-btn"
+          >
+            <i class="fas fa-certificate"></i> View Certificate
+          </a>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- PROJECTS -->
   <section class="section" id="projects">
@@ -168,6 +364,7 @@
         <span class="section-tag">Work</span>
         <h2 class="section-title">Academic Projects</h2>
       </div>
+
       <div class="projects-grid">
         <div class="project-card featured">
           <div class="project-top">
@@ -179,16 +376,19 @@
           </div>
           <h3>Nirai-Vault</h3>
           <p class="project-subtitle">Secure Staff Document Repository</p>
-          <p class="project-desc">A secure document management system with AES encryption, RBAC, and real-time audit logging for staff document security.</p>
+          <p class="project-desc">
+            A secure document management system with AES encryption, RBAC, and real-time audit logging for staff document security.
+          </p>
           <ul class="project-highlights">
-            <li>100% data integrity during security audits via AES encryption</li>
-            <li>Role-Based Access Control with granular departmental permissions</li>
-            <li>Admin dashboard with real-time Oracle SQL audit logs</li>
+            <li>100% data integrity during security audits via AES encryption.</li>
+            <li>Role-Based Access Control with granular departmental permissions.</li>
+            <li>Admin dashboard with real-time Oracle SQL audit logs.</li>
           </ul>
           <div class="project-tech">
             <span>Java</span><span>Spring Boot</span><span>Oracle SQL</span>
           </div>
         </div>
+
         <div class="project-card">
           <div class="project-top">
             <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
@@ -198,11 +398,14 @@
             </div>
           </div>
           <h3>Mini E-Commerce Website</h3>
-          <p class="project-desc">Full-stack e-commerce application with seamless product browsing, transaction flows, and optimised database queries.</p>
+          <p class="project-desc">
+            Full-stack e-commerce application with seamless product browsing, transaction flows, and optimised database queries.
+          </p>
           <div class="project-tech">
             <span>Spring Boot</span><span>Oracle SQL</span><span>JavaScript</span>
           </div>
         </div>
+
         <div class="project-card">
           <div class="project-top">
             <div class="project-icon"><i class="fas fa-user-circle"></i></div>
@@ -212,7 +415,9 @@
             </div>
           </div>
           <h3>Personal Portfolio Website</h3>
-          <p class="project-desc">Fully responsive, high-performance personal portfolio site with consistent cross-device visual integrity.</p>
+          <p class="project-desc">
+            Fully responsive, high-performance personal portfolio site with consistent cross-device visual integrity.
+          </p>
           <div class="project-tech">
             <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
           </div>
@@ -221,51 +426,88 @@
     </div>
   </section>
 
+  
+
   <!-- EDUCATION & CERTS -->
   <section class="section section-alt" id="education">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Background</span>
-        <h2 class="section-title">Education & Certifications</h2>
-      </div>
-      <div class="edu-certs-grid">
-        <div class="edu-card">
-          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
-          <div class="edu-info">
-            <h3>B.E. Computer Science & Engineering</h3>
-            <p class="edu-school">St. Joseph's College of Engineering & Technology</p>
-            <p class="edu-year">2022 – 2026</p>
-            <div class="edu-badges">
-              <span class="badge-gold"><i class="fas fa-star"></i> CGPA 8.3 / 10.0</span>
-              <span class="badge-silver"><i class="fas fa-trophy"></i> Top 3 in Department</span>
-            </div>
-          </div>
-        </div>
-        <div class="certs-grid">
-          <div class="cert-card">
-            <i class="fas fa-certificate"></i>
-            <p>Application Developer in Web & Mobile</p>
-            <span>Ministry of Skill Development</span>
-          </div>
-          <div class="cert-card">
-            <i class="fas fa-certificate"></i>
-            <p>C, C++ & Java Programming</p>
-            <span>Tamil Nadu ATTI</span>
-          </div>
-          <div class="cert-card">
-            <i class="fas fa-certificate"></i>
-            <p>Web Design & Code Debugging</p>
-            <span>Annai College of Engineering</span>
-          </div>
-          <div class="cert-card">
-            <i class="fas fa-certificate"></i>
-            <p>NPTEL Elite – Human Computer Interaction</p>
-            <span>NPTEL</span>
-          </div>
-        </div>
-      </div>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Background</span>
+      <h2 class="section-title">Education & Certifications</h2>
     </div>
-  </section>
+
+    <div class="edu-certs-grid">
+
+      <!-- EDUCATION -->
+      <div class="edu-card">
+        <div class="edu-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+
+        <div class="edu-info">
+          <h3>B.E. Computer Science & Engineering</h3>
+          <p class="edu-school">
+            St. Joseph's College of Engineering & Technology
+          </p>
+          <p class="edu-year">2022 – 2026</p>
+
+          <div class="edu-badges">
+            <span class="badge-gold">
+              <i class="fas fa-star"></i> CGPA 8.3 / 10.0
+            </span>
+
+            <span class="badge-silver">
+              <i class="fas fa-trophy"></i> Top 3 in Department
+            </span>
+          </div>
+
+          <!-- DOWNLOAD CV BUTTON -->
+          <div style="margin-top: 15px;">
+            <a href="BOVAS PRAVEEN DEVELOPER.docx (1).pdf" download class="cert-btn">
+              <i class="fas fa-download"></i> Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CERTIFICATIONS -->
+      <div class="certs-grid">
+
+        <div class="cert-card">
+          <i class="fas fa-certificate"></i>
+          <p>Web Development Internship</p>
+          <span>InternPe</span>
+        </div>
+
+        <div class="cert-card">
+          <i class="fas fa-certificate"></i>
+          <p>Java Developer Internship</p>
+          <span>Elevate Labs</span>
+        </div>
+
+        <div class="cert-card">
+          <i class="fas fa-certificate"></i>
+          <p>Full Stack Development Internship</p>
+          <span>Codtech IT Solutions Pvt. Ltd.</span>
+        </div>
+
+        <div class="cert-card">
+          <i class="fas fa-certificate"></i>
+          <p>Application Developer (Web & Mobile)</p>
+          <span>Skill India (PMKVY)</span>
+        </div>
+
+        <div class="cert-card">
+          <i class="fas fa-certificate"></i>
+          <p>Software Development Training</p>
+          <span>Techvolt Software Pvt. Ltd.</span>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
 
   <!-- AWARDS -->
   <section class="section" id="awards">
@@ -274,27 +516,32 @@
         <span class="section-tag">Recognition</span>
         <h2 class="section-title">Awards & Leadership</h2>
       </div>
+
       <div class="awards-grid">
         <div class="award-card">
           <div class="award-icon"><i class="fas fa-award"></i></div>
           <h3>Iconic of the Department</h3>
           <p>Recognised by college administration for outstanding academic performance and contributions.</p>
         </div>
+
         <div class="award-card">
           <div class="award-icon"><i class="fas fa-medal"></i></div>
           <h3>Academic Excellence</h3>
           <p>Consistently ranked in the top 3 of the department with CGPA 8.3/10.0.</p>
         </div>
+
         <div class="award-card">
           <div class="award-icon"><i class="fas fa-laptop"></i></div>
           <h3>Niral Thiruvizha 3.0</h3>
           <p>Competed in technical project challenges under the ICT theme.</p>
         </div>
+
         <div class="award-card">
           <div class="award-icon"><i class="fas fa-users"></i></div>
           <h3>Class Representative</h3>
           <p>Streamlined faculty-student communication and coordinated academic activities (2022–Present).</p>
         </div>
+
         <div class="award-card">
           <div class="award-icon"><i class="fas fa-hands-helping"></i></div>
           <h3>NSS Student Coordinator</h3>
@@ -311,9 +558,14 @@
         <span class="section-tag">Get In Touch</span>
         <h2 class="section-title">Contact Me</h2>
       </div>
+
       <div class="contact-wrapper">
         <div class="contact-info">
-          <p class="contact-intro">I'm currently seeking full-time opportunities. Whether you have a question or just want to say hi, my inbox is always open!</p>
+          <p class="contact-intro">
+            I'm currently seeking full-time opportunities. Whether you have a question
+            or just want to say hi, my inbox is always open.
+          </p>
+
           <div class="contact-items">
             <div class="contact-item">
               <i class="fas fa-map-marker-alt"></i>
@@ -328,11 +580,17 @@
               <span>bovaspraveensjcetcse@gmail.com</span>
             </div>
           </div>
+
           <div class="contact-socials">
-            <a href="#" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
-            <a href="#" class="social-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com/BovasPraveen" class="social-btn" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/bovas-praveen-6a3051331/" class="social-btn" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
           </div>
         </div>
+
         <form class="contact-form" id="contactForm">
           <div class="form-group">
             <input type="text" placeholder="Your Name" required />
@@ -346,7 +604,9 @@
           <div class="form-group">
             <textarea rows="5" placeholder="Your Message" required></textarea>
           </div>
-          <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
         </form>
       </div>
     </div>
@@ -357,7 +617,9 @@
     <p>Designed & Built by <span>Bovas Praveen A</span> &copy; 2025</p>
   </footer>
 
-  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
 
   <script src="script.js"></script>
 </body>
